@@ -1,0 +1,33 @@
+{
+  "businessInfo": {
+    "name": "Never Miss AI",
+    "description": "AI receptionist service for tradespeople",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US"
+    },
+    "telephone": "+1-800-NEVER-MISS",
+    "email": "support@nevermissai.com",
+    "url": "https://nevermissai.com"
+  },
+  "serviceAreas": [
+    "United States",
+    "Canada",
+    "United Kingdom",
+    "Australia"
+  ],
+  "businessHours": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "00:00",
+    "closes": "23:59"
+  }
+}

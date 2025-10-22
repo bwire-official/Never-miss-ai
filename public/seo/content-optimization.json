@@ -1,0 +1,47 @@
+{
+  "headings": {
+    "h1": "Never Miss Another Customer Call Again - AI Receptionist for Tradespeople",
+    "h2": [
+      "The Problem: Missing Calls = Missing Money",
+      "The Solution: AI That Never Sleeps",
+      "How It Works: Get Started in Minutes",
+      "Everything You Need: Built for Blue-Collar Businesses",
+      "Simple Pricing: One Plan, All Features",
+      "What Our Customers Say: Real Success Stories"
+    ],
+    "h3": [
+      "73% of calls go unanswered when you're on a job",
+      "24/7 Availability",
+      "Calendar Integration",
+      "SMS Notifications",
+      "Trade-Specific AI Training"
+    ]
+  },
+  "altText": {
+    "heroImage": "AI answering phone calls for tradespeople - Never Miss AI receptionist",
+    "logo": "Never Miss AI logo - AI receptionist for tradespeople",
+    "dashboard": "Never Miss AI dashboard showing call management interface"
+  },
+  "internalLinks": [
+    {
+      "text": "AI receptionist",
+      "href": "#features"
+    },
+    {
+      "text": "missed calls solution",
+      "href": "#stats"
+    },
+    {
+      "text": "appointment booking",
+      "href": "#how-it-works"
+    },
+    {
+      "text": "pricing plans",
+      "href": "#pricing"
+    },
+    {
+      "text": "customer testimonials",
+      "href": "#testimonials"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "imageOptimization": {
+    "heroImage": {
+      "src": "/call_hero_ai.png",
+      "alt": "AI answering phone calls for tradespeople",
+      "width": 600,
+      "height": 500,
+      "priority": true,
+      "loading": "eager"
+    },
+    "logo": {
+      "src": "/logo_main.png",
+      "alt": "Never Miss AI logo",
+      "width": 100,
+      "height": 100,
+      "priority": true
+    }
+  },
+  "lazyLoading": {
+    "sections": [
+      "#features",
+      "#how-it-works",
+      "#pricing",
+      "#testimonials",
+      "#faq"
+    ],
+    "images": [
+      "dashboard",
+      "testimonial-avatars",
+      "feature-icons"
+    ]
+  }
+}

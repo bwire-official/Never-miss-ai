@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nevermissai.com/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Block access to admin areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /scripts/

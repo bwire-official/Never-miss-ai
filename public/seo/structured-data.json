@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Never Miss AI",
+  "description": "24/7 AI receptionist for plumbers, electricians & HVAC pros. Never miss another customer call. Automatically answers, books appointments, and captures every lead.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "499",
+    "priceCurrency": "USD",
+    "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "499",
+      "priceCurrency": "USD",
+      "billingIncrement": "Monthly"
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "150"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Never Miss AI"
+  },
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "plumbers, electricians, HVAC technicians, contractors, tradespeople"
+  }
+}
